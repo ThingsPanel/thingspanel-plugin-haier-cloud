@@ -1,0 +1,20 @@
+{
+  "config": {
+    "source_id": "lab-haier-cloud",
+    "access_token": "sim-authorized-session",
+    "app_id": "sim-haier-app",
+    "app_key": "sim-public-fixture-key",
+    "client_id": "sim-client",
+    "timeout_ms": 3000,
+    "sim_endpoint": "http://sim-haier-cloud:8080"
+  },
+  "remote_id": "ac-001",
+  "expected": {
+    "indoorTemperature": 25.5,
+    "targetTemperature": 26,
+    "operationMode": 1,
+    "windSpeed": 3,
+    "onOffStatus": 1
+  },
+  "boundary": "仅 tpsim 构建连接本目录 Python 标准库模拟器，验证已授权会话的设备清单和数字模型只读 HTTP 报文；固定测试值，无真实海尔账号、云服务、设备、ThingsPanel 生产上报验收。生产构建拒绝 sim_endpoint 并固定 HTTPS。"
+}
