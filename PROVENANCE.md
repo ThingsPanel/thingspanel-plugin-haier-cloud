@@ -7,10 +7,6 @@
 - 请求只使用用户提供的应用与会话凭据。设备清单和数字模型分别走固定的 GET 和 POST 路径。每次签名计算使用实际发送的请求体。生产构建只允许固定 HTTPS 地址，模拟地址仅在显式 `tpsim` 构建可用。
 - 运行时、表单转换、绑定协调及其测试沿用 ThingsPanel 自有代码，与 [Apache-2.0 插件运行时基线](https://github.com/ThingsPanel/thingspanel-plugin-can-dbc/tree/f6933355cb49ebadbe64952b52bd97b41d035aec) 对照，仅需替换插件标识。模拟器和测试使用本项目的合成设备及凭据。当前 ThingsPanel 自有代码按 [Apache-2.0](LICENSE) 发布，依赖保留各自条款。历史 SDK v1.1.0 模块归档本身不含 LICENSE，未改动该版本。
 
-## 历史范围
-
-[旧版源码与原许可](https://github.com/ThingsPanel/thingspanel-plugin-haier-cloud/tree/77fec40d244d22ef43ce780f391df266283a20d9) 保留原 GPL-3.0-only 许可及归属。[NOTICE](NOTICE) 保留历史原文。旧版发布物、对应源码与历史记录不因这次替换而改变许可。
-
 ## 本地复核
 
 ```sh
