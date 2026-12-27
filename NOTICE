@@ -1,26 +1,15 @@
-ThingsPanel Haier Cloud read-only connector
-SPDX-License-Identifier: GPL-3.0-only
+ThingsPanel Haier Cloud connector
+Copyright (C) 2026 ThingsPanel contributors
+SPDX-License-Identifier: Apache-2.0
 
-Derived protocol implementation:
-  MiHomeHub, Copyright (C) 2026 Feiyu
-  Author / upstream: Feiyudevs/MiHomeHub
-  Source: https://github.com/Feiyudevs/MiHomeHub
-  Reference commit: a73bd5937b8a4578ea0eda41739b5fb4fdfba292
-  Files studied locally:
-    Services/ThirdParty/Haier/HaierCloudClient.cs
-    Services/ThirdParty/Haier/HaierSpecBuilder.cs
-    Services/ThirdParty/Haier/HaierProvider.cs
-  Upstream license: GPL-3.0-only (full text in LICENSE).
-  Upstream comments identify banto6/haier as a protocol reference; no additional
-  source was fetched or bundled for this port.
+The current ThingsPanel implementation is distributed under the Apache License,
+Version 2.0. This applies to the new driver, ThingsPanel runtime, original
+ThingsPanel tests, simulator and build files. Dependencies retain their own
+terms. The vendor has not endorsed this project.
 
-Modifications on 2026-12-27 by ThingsPanel contributors:
-  Port authorized-session read-only device list and digital-model HTTP calls to
-  Go; add ThingsPanel Schema/Discover/Collect, air-conditioner numeric mapping,
-  strict response validation, bounded reads, a total operation deadline,
-  credential-safe errors, fixed production HTTPS endpoints, explicit tpsim-only
-  simulator adaptation, Go tests and a Python standard-library simulator.
-
-No upstream app keys, user tokens or other real credentials are distributed.
-All credentials in live/case.json and tests are public simulator fixtures.
-This is an independent integration; no Haier endorsement is implied.
+The prior driver was replaced in full. Implementation files: driver.go, cloud.go and readings.go.
+The interoperability requirements come from the connector's published
+configuration and telemetry contract, synthetic local tests (driver_test.go,
+live/case.json, live/sim.py) and local protocol observations. No upstream
+implementation or upstream test fixtures were imported into the replacement.
+See PROVENANCE.md for scope, validation and version history.
